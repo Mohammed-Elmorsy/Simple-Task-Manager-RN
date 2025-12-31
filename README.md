@@ -24,8 +24,8 @@ A simple React Native task management app built with Expo and TypeScript.
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
-   cd To-Do-RN
+   git clone https://github.com/Mohammed-Elmorsy/Simple-Task-Manager-RN.git
+   cd Simple-Task-Manager-RN
    ```
 
 2. Install dependencies:
@@ -48,7 +48,7 @@ A simple React Native task management app built with Expo and TypeScript.
 ## Project Structure
 
 ```
-To-Do-RN/
+Simple-Task-Manager-RN/
 ├── App.tsx                 # Main app with state management
 ├── types/
 │   └── Task.ts             # Task interface
